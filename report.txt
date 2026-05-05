@@ -1,0 +1,9 @@
+=== New Proctoring Session ===
+2026-04-29 10:59:22 - Looking away
+2026-04-29 10:59:24 - Phone detected
+2026-04-29 10:59:25 - Looking away
+2026-04-29 10:59:28 - Phone detected
+2026-04-29 10:59:28 - Looking away
+2026-04-29 10:59:31 - Phone detected
+2026-04-29 10:59:31 - Looking away
+2026-04-29 10:59:34 - Looking away
